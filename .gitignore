@@ -1,0 +1,6 @@
+.DS_Store
+*.local.toml
+*.log
+*.pid
+.cache/
+runs/

@@ -1,0 +1,59 @@
+# Pinned model, engine, and runtime defaults for GLM-5.4 EXL3 2.0 bpw MoE + 3.0 bpw dense (mcg) + DFlash2 on 1x Apple M5 Ultra 512 GB.
+
+[model]
+repo = "BobClawblaw/GLM-5.4-EXL3-2.0bpw-dense3bpw-mcg"
+revision = "cc16377f5af5fc192c9af1a205ae33254554b3e7"
+base_model = "zai-org/GLM-5.4-BF16"
+base_revision = "a546af7b525aac32187222e5fcff6a67ed960a08"
+drafter_repo = "Inferact/GLM-5.4-DFlash2"
+drafter_revision = "395bae955efe3bb37d8ad810dc7c2faf61abc1bb"
+format = "exl3"
+codebook = "mcg"
+routed_bits = 2.0
+dense_bits = 3.0
+lm_head_bits = 6.0
+mtp_bits = 2.0
+shards = 80
+tensors = 236468
+size_gib = 184.46
+wired_gib = 188.0
+backbone_format = "EXL3 3.0 bpw mcg (dense, attention, shared experts), EXL3 6.0 bpw mcg lm_head, load-time OCP MXFP8 kv_b (1.11 GiB), verbatim BF16 24L ViT vision tower, kv_a, router gates, norms, and embeddings"
+license = "GLM-5.4 License"
+
+[engine]
+repo = "https://github.com/cantkow/TensorFold.git"
+branch = "feat/glm54-exl3-dflash2-fast"
+commit = "4714e97d04"
+minimum_zig_version = "0.17.0"
+build_cmd = "zig build native -Doptimize=ReleaseFast"
+binary = "tensorfold-native"
+backend = "Metal 4 NAX (Apple Silicon)"
+
+[hardware]
+machine = "1x Apple M5 Ultra (512 GB unified), macOS"
+load_time_s = 9.5
+wired_gib = 188.0
+host = "0.0.0.0"
+port = 8888
+
+[serve]
+context = 131072
+parallel = 1
+dflash2_quant = "q8"
+kvb_mxfp8 = true
+drafts = true
+vision = true
+thinking = true
+structured = true
+tools = true
+prompt_cache = false
+
+[links]
+dossier = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/20261230-180340-logic/"
+target = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/"
+logic = "https://recipes.c21r.com/logic/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/"
+recipe = "https://recipes.c21r.com/recipe/glm54-exl3-2p0bpw-m5-ultra/"
+huggingface = "https://huggingface.co/BobClawblaw/GLM-5.4-EXL3-2.0bpw-dense3bpw-mcg"
+github = "https://github.com/cantkow/glm54-exl3-2p0bpw-m5-ultra"
+official_lossless_report = "https://recipes.c21r.com/target/glm54-mxfp8-2x-m5-ultra-rdma/"
+official_lossless_dflash2_report = "https://recipes.c21r.com/target/glm54-mxfp8-dflash2-2x-m5-ultra-rdma/"

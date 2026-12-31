@@ -23,7 +23,7 @@ license = "GLM-5.4 License"
 [engine]
 repo = "https://github.com/cantkow/TensorFold.git"
 branch = "feat/glm54-fitq2-dflash2-fast"
-commit = "e81de4c39a"
+commit = "f45779f447"
 minimum_zig_version = "0.17.0"
 build_cmd = "zig build native -Doptimize=ReleaseFast"
 binary = "tensorfold-native"
@@ -49,12 +49,12 @@ tools = true
 prompt_cache = true
 
 [links]
-dossier = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/20261231-114836-logic/"
+dossier = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/20261231-143304-logic/"
 target = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/"
 logic = "https://recipes.c21r.com/logic/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/"
 recipe = "https://recipes.c21r.com/recipe/glm54-exl3-2p0bpw-m5-ultra/"
 huggingface = "https://huggingface.co/BobClawblaw/GLM-5.4-EXL3-2.0bpw-dense3bpw-mcg"
 github = "https://github.com/cantkow/glm54-exl3-2p0bpw-m5-ultra"
-fitq2_comparison_report = "https://recipes.c21r.com/target/glm54-fitq2-2p0bpw-dense3bpw-dflash2-m5-ultra/20261231-113117-logic/"
+fitq2_comparison_report = "https://recipes.c21r.com/target/glm54-fitq2-2p0bpw-dense3bpw-dflash2-m5-ultra/20261231-141642-logic/"
 official_lossless_report = "https://recipes.c21r.com/target/glm54-mxfp8-2x-m5-ultra-rdma/"
 official_lossless_dflash2_report = "https://recipes.c21r.com/target/glm54-mxfp8-dflash2-2x-m5-ultra-rdma/"

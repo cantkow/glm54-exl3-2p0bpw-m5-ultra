@@ -22,8 +22,8 @@ license = "GLM-5.4 License"
 
 [engine]
 repo = "https://github.com/cantkow/TensorFold.git"
-branch = "feat/glm54-exl3-dflash2-fast"
-commit = "4714e97d04"
+branch = "feat/glm54-fitq2-dflash2-fast"
+commit = "e5f1109a4b"
 minimum_zig_version = "0.17.0"
 build_cmd = "zig build native -Doptimize=ReleaseFast"
 binary = "tensorfold-native"
@@ -31,7 +31,7 @@ backend = "Metal 4 NAX (Apple Silicon)"
 
 [hardware]
 machine = "1x Apple M5 Ultra (512 GB unified), macOS"
-load_time_s = 9.5
+load_time_s = 7.4
 wired_gib = 188.0
 host = "0.0.0.0"
 port = 8888
@@ -49,7 +49,7 @@ tools = true
 prompt_cache = false
 
 [links]
-dossier = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/20261230-180340-logic/"
+dossier = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/20261231-001707-logic/"
 target = "https://recipes.c21r.com/target/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/"
 logic = "https://recipes.c21r.com/logic/glm54-exl3-2p0bpw-dense3bpw-dflash2-m5-ultra/"
 recipe = "https://recipes.c21r.com/recipe/glm54-exl3-2p0bpw-m5-ultra/"
